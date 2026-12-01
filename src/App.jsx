@@ -356,10 +356,10 @@ end`}</pre>
             engineering problems.
           </p>
           <div className="contact-cards">
-            <a href="mailto:babhusankar0@gmail.com" className="contact-card">
+            <a href="mailto:babhusankar.g@gmail.com" className="contact-card">
               <span className="contact-icon"><SiGmail size={28} color="#e2e8f0" /></span>
               <span className="contact-label">Email</span>
-              <span className="contact-value">babhusankar0@gmail.com</span>
+              <span className="contact-value">babhusankar.g@gmail.com</span>
             </a>
             <a
               href="https://linkedin.com"
